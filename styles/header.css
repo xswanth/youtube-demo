@@ -68,9 +68,53 @@
     margin-left: -1px;
     margin-right: 10px;
 }
+.searchbtn,
+.voicebtn,
+.upicon-container,
+.ytapps-container,
+.ytnoti-container,
+.profico-container{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+}
+.searchbtn .tooltip,
+.voicebtn .tooltip,
+.upicon-container .tooltip,
+.ytapps-container .tooltip,
+.ytnoti-container .tooltip,
+.proficon-container .tooltip
+{
+    background-color: gray;
+    color: white;
+    font-family: Roboto, Arial;
+    font-size: 12px;
+    border-radius: 2px;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    position: absolute;
+    bottom: -30px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s;
+    white-space: nowrap;
+}
+
+.searchbtn:hover .tooltip,
+.voicebtn:hover .tooltip,
+.upicon-container:hover .tooltip,
+.ytapps-container:hover .tooltip,
+.ytnoti-container:hover .tooltip,
+.proficon-container:hover .tooltip
+{
+    opacity: 1;
+}
+
 .searchIcon{
     height: 25px;
-    margin-top: 4px;
 }
 .voicebtn{
     width: 40px;
@@ -81,7 +125,6 @@
 }
 .voiceIcon{
     height: 24px;
-    margin-top: 4px;
 }
 .upicon{
     height: 25px;
