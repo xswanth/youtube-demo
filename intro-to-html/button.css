@@ -1,0 +1,38 @@
+.Bt1 {
+  background-color: rgb(194, 36, 36);
+  color: white;
+  border: none;
+  height: 35px;
+  width: 100px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+  box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.2);
+}
+.Bt2 {
+  background-color: white;
+  color: black;
+  border: 2px solid blue;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 1px;
+  cursor: pointer;
+  margin-left: 10px;
+  box-shadow: 5px 5px 5px blue;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-radius 1s;
+}
+.Bt2:hover {
+  background-color: blue;
+  color: white;
+  border-radius: 5px;
+}
+.Bt2:active {
+  background-color: rgb(255, 0, 0);
+  border-color: black;
+  border-radius: 10px;
+}

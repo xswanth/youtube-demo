@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grid exec</title>
+    </head>
+    <body style="padding-bottom: 1000px;">
+        <div style="
+            display: grid;
+            grid-template-columns: 100px 100px;
+        ">
+            <div style="background-color: lightblue;">
+                div1
+            </div>
+            <div style="background-color: lightpink;">
+                div2
+                <p>hello</p>
+            </div>
+        </div>
+
+        <div style="
+            display: grid;
+            grid-template-columns: 100px 100px 200px;
+            margin-top: 20px;
+        ">
+            <div style="background-color: lightblue;">
+                div1
+            </div>
+            <div style="background-color: lightpink;">
+                div2
+                <p>hello</p>
+            </div>
+            <div style="background-color: lightblue;">
+                div1
+            </div>
+            <div style="background-color: lightpink;">
+                div
+            </div>
+        </div>
+
+        <div style="display: grid;
+            grid-template-columns: 100px 1fr;
+            margin-top: 20px;
+        ">
+            <div style="background-color: bisque;">1st</div>
+            <div style="background-color: cadetblue;">2nd</div>
+        </div>
+        
+        <div style="display: grid;
+            grid-template-columns: 100px 1fr 3fr;
+            margin-top: 20px;
+        ">
+            <div style="background-color: bisque;">1st</div>
+            <div style="background-color: cadetblue;">2nd</div>
+            <div style="background-color: bisque;">1st</div>
+        </div>
+        
+        <div style="display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            margin-top: 20px;
+            column-gap: 20px;
+            row-gap: 20px;
+        ">
+            <div style="background-color: bisque; height: 200px;">1st</div>
+            <div style="background-color: cadetblue; height: 200px">2nd</div>
+            <div style="background-color: bisque; height: 200px">3rd</div>
+            <div style="background-color: cadetblue; height: 200px">2nd</div>
+            <div style="background-color: bisque; height: 200px;">1st</div>
+            <div style="background-color: cadetblue; height: 200px">2nd</div>
+        </div>
+    </body>
+</html>
